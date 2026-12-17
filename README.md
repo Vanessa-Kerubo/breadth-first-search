@@ -61,4 +61,58 @@ The program uses an adjacency list to represent the graph and traverses it start
 1. A graph is created with seven vertices numbered from 0 to 6.
 2. Edges are added to connect the vertices.
 3. BFS starts from vertex 0.
-4. Vertex 0 is marked as visited and inserted into
+4. Vertex 0 is marked as visited and inserted into the queue.
+5. The algorithm removes the front vertex from the queue and prints it.
+6. Its unvisited neighbours are marked as visited and inserted into the queue.
+7. The process continues until the queue becomes empty.
+8. The traversal ends after all reachable vertices have been visited.
+
+## 6. Sample Graph
+
+The graph used in the implementation has the following connections:
+
+```text
+        0
+       / \
+      1   2
+     / \ / \
+    3  4 5  6
+```
+
+The graph is undirected, meaning that connections can be traversed in both directions.
+
+## 7. Sample Output
+
+```text
+BFS Traversal: 0 1 2 3 4 5 6
+```
+
+## 8. Time and Space Complexity
+
+### Time Complexity
+
+**O(V + E)**
+
+Where:
+- V represents the number of vertices.
+- E represents the number of edges.
+
+Each vertex and edge is processed at most a constant number of times when using an adjacency list.
+
+### Space Complexity
+
+**O(V + E)** for the graph representation and **O(V)** additional space for the queue and visited array.
+
+## 9. Applications of BFS
+
+BFS can be used in:
+
+- Finding the shortest path in an unweighted graph.
+- Network traversal.
+- Social network analysis.
+- Web crawling.
+- Finding connected vertices in a graph.
+
+## 10. Conclusion
+
+Breadth-First Search is an important graph traversal algorithm that explores vertices level by level. Its implementation using a queue demonstrates the FIFO principle and the importance of tracking visited vertices. This project provides a practical understanding of graph traversal and the application of queue data structures in C++.
